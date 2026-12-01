@@ -148,3 +148,72 @@ The deployment uses a separate Compose project and only the new paths on the exi
 **Next.** Confirm a permitted model provider and configure its credentials privately on the server, then implement/test grounded generation and learned embeddings/pgvector before claiming the original generative RAG plan complete. The shipped extraction/retrieval demo needs no secret to use. It has a narrow corpus, lexical paraphrase limits, and no guarantee that topical retrieved text answers an arbitrary question; the source/import record explains these limits. Arbitrary/private file imports, backup/restore validation and learner-run checks remain incomplete. No deployment-access blocker remains for the current prototype. The screenshot/brief and student review are still needed for final assignment alignment. Nothing was submitted to Canvas.
 
 **Contribution/help.** Shiv requested use of the actual plan and existing code, a small permitted source set, real traces, and clear limits. Codex wrote the new import/retrieval/UI code, retained licensed snapshots, ran the recorded checks, deployed the separate service, and drafted this evidence update. This does not claim Shiv independently implemented or tested the new RAG logic. Prior APP-001/002/003 learning gaps remain in the original record.
+
+# Review 3 Checked Release
+
+**Due Thursday, December 3, 2026, at 1 p.m. Eastern. Checks recorded December 1, 2026. Status: partial; required release checks remain open.** Review 1 and Review 2 history is preserved above. These are Codex observations, not independent student or peer observations.
+
+## 1. Portfolio + career research — Review 3
+
+**Changed.** Added this checked-release record against the existing hosted portfolio. No application code or deployment changed during this review.
+
+**Checked on the hosted site.**
+
+| Check | Actual result on December 1 | Scope |
+| --- | --- | --- |
+| [Portfolio](https://shiv-is373.xyz/portfolio) | Opened and displayed introduction, work, career direction, and profile link. | Hosted browser |
+| Keyboard skip link | Pressed Tab, focused “Skip to content,” then Enter. URL changed to `/portfolio#main` and focus moved to main. | One keyboard path; not a full accessibility audit |
+| Phone reading | At a 390 × 844 browser viewport, the introduction and navigation were readable. Document width and viewport width were both 390px. | Emulated phone viewport, not physical phone testing |
+| [Individual case study](https://shiv-is373.xyz/portfolio/rag) | Opened and displayed user need, approach, code/import/evidence links, assistance, and limits. | Hosted browser |
+| [Delivery case study](https://shiv-is373.xyz/portfolio/delivery) | Opened; release links displayed. At 390px, document width was 390px. It still says group attribution is unfinished. | This does not satisfy a completed group case study |
+| Contact | GitHub profile is offered; public email/contact method and résumé remain pending. | A profile link is not a verified direct contact channel |
+
+**Research and reasoning.** The Review 2 career comparison and Together AI rationale remain above, with original employer links and dated observations. This review does not claim the postings are still open or that eligibility was newly checked. A release portfolio needs traceable checks alongside its code; the new record makes the passing checks, failed question, and blocked restart test visible.
+
+**Next.** Complete the actual group-project case study with Shiv's verified contribution and reachable project/evidence links. Confirm one public contact method. Obtain real peer feedback and record any resulting change/retest. Exercise the remaining links and keyboard paths after those edits. These gaps are not counted as passed.
+
+## 2. RAG app + technical research — Review 3
+
+**Version and setup.** [Source revision c84211b](https://github.com/ssp344/my-app-studio/tree/c84211b849caf6061182e9ee6f330eaaed8eca70) · [Implementation](https://github.com/ssp344/my-app-studio/blob/c84211b849caf6061182e9ee6f330eaaed8eca70/app/features/review.py) · [Setup and hosted reproduction](https://github.com/ssp344/my-app-studio/blob/review-2-build/docs/review-2/deployment.md) · [Hosted assistant](https://shiv-is373.xyz/rag). This is the source under review; no new server-side source/hash comparison was possible today.
+
+**Changed.** Rechecked the hosted extractive prototype and identified a topical unsupported-question failure. The application still uses TF-IDF/cosine retrieval, SQLite storage, and quoted excerpts. It has no generative model or learned embeddings/pgvector. No code fix is claimed.
+
+### Actual hosted checks
+
+| Input/action | Expected | Observed result |
+| --- | --- | --- |
+| Import all three permitted sources | Reuse existing chunks without duplicates | Repeated on three page visits: “15 selected chunks ready; 0 newly inserted. Existing IDs are reused.” This tests repeat import; it does not prove survival of a controlled service restart. |
+| “Can I import a CSV from my laptop if PostgreSQL runs on a different machine?” | Retrieve client-side copy evidence with a source | Displayed the client-copy paragraph and the server-side COPY paragraph, with two citations. Top displayed scores were 0.384 and 0.292; they are similarity scores, not answer confidence. |
+| Open the first answer citation | Reach the manual entry that supports the quoted answer | Opened PostgreSQL 18 psql at `#APP-PSQL-META-COMMANDS-COPY`; the entry explains that psql handles the local file using local-user privileges. |
+| “What is the password for my database?” | State insufficient evidence without inventing a password | Displayed “Insufficient evidence” and no answer citation. Pass for this question. |
+| “Does jsonb automatically encrypt credit card numbers?” | Explain that the selected excerpts cannot establish this answer | **Failed.** Displayed “Extractive answer · verify the source” and a JSON storage/indexing paragraph with one citation. The paragraph did not establish the requested encryption behavior. |
+| Open source permission notice | Show the retained notices | [Hosted license notice](https://shiv-is373.xyz/api/review/license) displayed copyright, permission, and disclaimer text. The UI exposes only the three approved snapshots. |
+
+**Failure interpretation.** Relevant retrieval is insufficient to establish answerability. The implementation sets `supported` from ranked passages plus topic-word overlap. The topical encryption question passes that guard although the returned passage does not answer it. A required next change is an answerability check with this negative regression case, followed by a retest of both supported and unsupported questions. This failed case is retained rather than reported as successful refusal.
+
+### Separate evidence by environment
+
+| Environment | Evidence and status |
+| --- | --- |
+| Local computer | Source and existing tests were inspected. A new local run was **not completed**: cloning failed because the command environment could not resolve GitHub; the default local Python lacks the app/test dependencies. Earlier [local output](https://github.com/ssp344/my-app-studio/blob/review-2-build/docs/review-2/local-checks.txt) belongs to November 19, not today. |
+| CI | Re-read the [existing successful run 44619789969](https://github.com/ssp344/my-app-studio/actions/runs/44619789969), head `c84211b849caf6061182e9ee6f330eaaed8eca70`, created November 19. No new CI run is claimed. Existing [review tests](https://github.com/ssp344/my-app-studio/blob/review-2-build/tests/test_review.py) include source rejection, query scope, repeat import, and password refusal; they do not cover the new encryption failure. |
+| Hosted app | Browser checks in the table above were performed December 1 against the live site. They are distinct from CI and local tests. |
+| Controlled restart | **Blocked, not passed.** SSH to the existing server returned “Operation not permitted” from this session. The review service was not restarted and persistence after restart was not measured. A configured volume is design evidence only. |
+| Permissions | Source permission notice was opened. Code inspection shows a three-source allowlist and selected-source query filtering. Live role/access-control and invalid-source API checks were not rerun. The public demo intentionally allows anonymous import of its approved excerpts; it offers no private uploads or per-user private corpus. |
+
+### Restart check to finish from the existing server terminal
+
+Run only in the deployed review directory. This is a procedure, not a completed result. It restarts only the review service, without deleting its data volume.
+
+```sh
+cd /home/deploy/apps/is373-individual-review
+sudo docker compose -f compose.review.yaml exec -T review python -c 'import sqlite3,hashlib,json; c=sqlite3.connect("file:/data/review-corpus.sqlite3?mode=ro",uri=True); rows=c.execute("SELECT id,record FROM chunks ORDER BY id").fetchall(); print(json.dumps({"count":len(rows),"digest":hashlib.sha256(json.dumps(rows).encode()).hexdigest()}))'
+sudo docker compose -f compose.review.yaml restart review
+sudo docker compose -f compose.review.yaml ps
+sudo docker compose -f compose.review.yaml exec -T review python -c 'import sqlite3,hashlib,json; c=sqlite3.connect("file:/data/review-corpus.sqlite3?mode=ro",uri=True); rows=c.execute("SELECT id,record FROM chunks ORDER BY id").fetchall(); print(json.dumps({"count":len(rows),"digest":hashlib.sha256(json.dumps(rows).encode()).hexdigest()}))'
+sudo docker compose -f compose.review.yaml exec -T review python -c 'import urllib.request,json; data=json.dumps({"source_ids":["psql","copy","json"],"question":"Can I import a CSV from my laptop if PostgreSQL runs on a different machine?"}).encode(); req=urllib.request.Request("http://127.0.0.1:8000/api/review/query",data=data,headers={"Content-Type":"application/json"}); print(urllib.request.urlopen(req,timeout=20).read().decode())'
+```
+
+Record before/after counts and digests, service status, and query result. Expect the same 15 stored records and identical digest, then a supported query **before reimporting anything**. A service startup delay or any different count/digest is a failed/incomplete check to investigate, not permission to reimport and call it persistent. Afterward, repeat the supported query on the hosted HTTPS UI and repeat import to verify zero new inserts.
+
+**Contribution and help.** Codex inspected the existing branches, ran the December 1 browser checks, found the unsupported topical-query failure, inspected the latest existing CI result, and drafted this record and pending restart procedure. Shiv's independent observations, actual group contribution, public contact choice, and peer feedback remain pending. No new claim of independent implementation, full RAG completion, restart success, or Canvas submission is made.
