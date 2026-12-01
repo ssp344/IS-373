@@ -167,11 +167,13 @@ The deployment uses a separate Compose project and only the new paths on the exi
 
 [Current hosted browser results](https://github.com/ssp344/my-app-studio/blob/review-3-checked/docs/review-3/hosted-graph-browser.json) · [Link results](https://github.com/ssp344/my-app-studio/blob/review-3-checked/docs/review-3/links.json).
 
-**Professor access.** Authenticated GitHub permission lookup on December 1 returned `none` for `kaw393939` on the private group repository. This is the account that owns the course materials. If the professor uses a different GitHub account, that account must be checked separately. The repository remains private. Its owner Kushal can open Settings → Collaborators → Add people, invite the confirmed instructor username, and have the instructor accept the invitation. After acceptance, recheck permission and ask the instructor to open the evidence URL. No invitation was sent during this work.
+**Professor access.** Authenticated GitHub permission lookup was repeated for this record update on December 1 and returned `none` for `kaw393939` on the private group repository. This is the account that owns the course materials. If the professor uses a different GitHub account, that account must be checked separately. The repository remains private. Its owner Kushal can open Settings → Collaborators → Add people, invite the confirmed instructor username, and have the instructor accept the invitation. After acceptance, recheck permission and ask the instructor to open the evidence URL. No invitation was sent during this work.
 
 [GitHub collaborator instructions](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/repository-access-and-collaboration/inviting-collaborators-to-a-personal-repository).
 
-**Next.** Shiv was asked which email he wants publicly displayed. An answer is still needed before adding the contact link. Confirm the instructor’s GitHub identity and accepted access. Student walkthrough and real peer feedback remain pending. No student observations or peer feedback were invented.
+**Contact and student walkthrough — pending.** No usable public email/LinkedIn URL or personal walkthrough observation has been supplied. These fields await Shiv’s actual values. The existing hosted model checks above are Codex observations. A contact link can be added and tested after Shiv supplies the address or URL.
+
+**Next.** Confirm the instructor’s GitHub identity and accepted access. Student walkthrough and real peer feedback remain pending. No student observations or peer feedback were invented.
 
 ## 2. RAG app + technical research
 
@@ -209,6 +211,6 @@ The deployment uses a separate Compose project and only the new paths on the exi
 
 Final observed review-service memory was 51.75 MiB of its 192 MiB cap.
 
-**Limits and next.** Graph coverage is seven curated relationships over 15 paragraphs from three manuals. Paraphrases and unseen relationships can miss evidence. Lexical coverage is an imperfect refusal rule. Browser model accuracy and memory/performance vary by device. Instructor agreement on this equivalent small corpus remains unconfirmed. Backup recovery and broad device evaluation remain open. The earlier provider/credential blocker is resolved by browser inference. Public contact and instructor access remain unfinished.
+**Limits and next.** Graph coverage is seven curated relationships over 15 paragraphs from three manuals. Paraphrases and unseen relationships can miss evidence. Lexical coverage is an imperfect refusal rule. Browser model accuracy and memory/performance vary by device. The brief describes approximately five short documents as a starting-scope guideline. It asks students to agree an equivalent corpus/query set with the instructor when the domain differs. It does not specify a separate approval step solely because a source set contains fewer than five documents. This app’s 15 paragraphs from three PostgreSQL manuals are disclosed, and any instructor acceptance of equivalent scope remains unevidenced. This is a scope clarification, rather than an established universal approval prerequisite. Backup recovery and broad device evaluation remain open. The earlier provider/credential blocker is resolved by browser inference. Public contact and instructor access remain unfinished.
 
 **Contribution and AI assistance.** Shiv supplied scope, the failing question, preservation requirements and the request for a no-cost implementation. Codex chose and implemented the graph path and browser inference, corrected the failed context trial, ran the checks and deployment, and drafted this record. Independent student testing/explanation and peer feedback remain pending. Nothing has been submitted to Canvas.
