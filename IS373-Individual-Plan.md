@@ -151,69 +151,72 @@ The deployment uses a separate Compose project and only the new paths on the exi
 
 # Review 3 Checked Release
 
-**Due Thursday, December 3, 2026, at 1 p.m. Eastern. Checks recorded December 1, 2026. Status: partial; required release checks remain open.** Review 1 and Review 2 history is preserved above. These are Codex observations, not independent student or peer observations.
+**Due December 3, 2026, at 1 p.m. Eastern. Updated December 1.** Current implementation uses graph retrieval and real browser generation. Public email and professor access remain pending. The [earlier extractive release record](https://github.com/ssp344/IS-373/blob/3124185/IS373-Individual-Plan.md#review-3-checked-release) preserves the original failure, fix and earlier checks. Review 1 and Review 2 above are unchanged.
 
-## 1. Portfolio + career research — Review 3
+## 1. Portfolio + career research
 
-**Changed.** Added this checked-release record against the existing hosted portfolio. No application code or deployment changed during this review.
+**Changed.** The hosted portfolio includes the individual PostgreSQL assistant and the Physics Study-Guide Content System planning case. The individual case now explains graph retrieval and browser generation. The group case identifies the verified source-locator correction, keyword comparison proposal, approvals and documentation contribution. The shared project still has planning documents, with the integrated group product awaiting implementation.
 
-**Checked on the hosted site.**
+[Portfolio](https://shiv-is373.xyz/portfolio) · [Individual case](https://shiv-is373.xyz/portfolio/rag) · [Group case](https://shiv-is373.xyz/portfolio/delivery) · [App PR #8](https://github.com/ssp344/my-app-studio/pull/8) · [Existing-record PR #5](https://github.com/ssp344/IS-373/pull/5).
 
-| Check | Actual result on December 1 | Scope |
-| --- | --- | --- |
-| [Portfolio](https://shiv-is373.xyz/portfolio) | Opened and displayed introduction, work, career direction, and profile link. | Hosted browser |
-| Keyboard skip link | Pressed Tab, focused “Skip to content,” then Enter. URL changed to `/portfolio#main` and focus moved to main. | One keyboard path; not a full accessibility audit |
-| Phone reading | At a 390 × 844 browser viewport, the introduction and navigation were readable. Document width and viewport width were both 390px. | Emulated phone viewport, not physical phone testing |
-| [Individual case study](https://shiv-is373.xyz/portfolio/rag) | Opened and displayed user need, approach, code/import/evidence links, assistance, and limits. | Hosted browser |
-| [Delivery case study](https://shiv-is373.xyz/portfolio/delivery) | Opened; release links displayed. At 390px, document width was 390px. It still says group attribution is unfinished. | This does not satisfy a completed group case study |
-| Contact | GitHub profile is offered; public email/contact method and résumé remain pending. | A profile link is not a verified direct contact channel |
+**Contribution evidence.** The group record and submitted reviews establish Shiv’s planning and review work. PR #2 confirms physics research and source/ingestion responsibilities. These duties remain distinct from implemented ingestion. The portfolio records AI research/drafting help. The career direction and dated employer research above still explain the focus on testable services and release evidence.
 
-**Research and reasoning.** The Review 2 career comparison and Together AI rationale remain above, with original employer links and dated observations. This review does not claim the postings are still open or that eligibility was newly checked. A release portfolio needs traceable checks alongside its code; the new record makes the passing checks, failed question, and blocked restart test visible.
+[Shared decision trail](https://github.com/kushalpatel71/is373-group-content-system/blob/main/docs/group-plan.md#peer-review-decision-trail) · [Shiv’s approval](https://github.com/kushalpatel71/is373-group-content-system/pull/2#pullrequestreview-5878564014) · [Documentation commit](https://github.com/kushalpatel71/is373-group-content-system/commit/3b914f454b50555e8072aaca2f6d734c699244d5).
 
-**Next.** Complete the actual group-project case study with Shiv's verified contribution and reachable project/evidence links. Confirm one public contact method. Obtain real peer feedback and record any resulting change/retest. Exercise the remaining links and keyboard paths after those edits. These gaps are not counted as passed.
+**Checked.** The new hosted browser run exercised all four review routes at 390×844, keyboard skip-to-main, Work/Direction links, group-case navigation, displayed encryption refusal, a supported JSON citation and source-change handling. These checks used an emulated phone. Earlier link evidence records 30 public HTTP 200 responses and five private group links requiring authentication.
 
-## 2. RAG app + technical research — Review 3
+[Current hosted browser results](https://github.com/ssp344/my-app-studio/blob/review-3-checked/docs/review-3/hosted-graph-browser.json) · [Link results](https://github.com/ssp344/my-app-studio/blob/review-3-checked/docs/review-3/links.json).
 
-**Version and setup.** [Source revision c84211b](https://github.com/ssp344/my-app-studio/tree/c84211b849caf6061182e9ee6f330eaaed8eca70) · [Implementation](https://github.com/ssp344/my-app-studio/blob/c84211b849caf6061182e9ee6f330eaaed8eca70/app/features/review.py) · [Setup and hosted reproduction](https://github.com/ssp344/my-app-studio/blob/review-2-build/docs/review-2/deployment.md) · [Hosted assistant](https://shiv-is373.xyz/rag). This is the source under review; no new server-side source/hash comparison was possible today.
+**Professor access.** Authenticated GitHub permission lookup was repeated for this record update on December 1 and returned `none` for `kaw393939` on the private group repository. This is the account that owns the course materials. If the professor uses a different GitHub account, that account must be checked separately. The repository remains private. Its owner Kushal can open Settings → Collaborators → Add people, invite the confirmed instructor username, and have the instructor accept the invitation. After acceptance, recheck permission and ask the instructor to open the evidence URL. No invitation was sent during this work.
 
-**Changed.** Rechecked the hosted extractive prototype and identified a topical unsupported-question failure. The application still uses TF-IDF/cosine retrieval, SQLite storage, and quoted excerpts. It has no generative model or learned embeddings/pgvector. No code fix is claimed.
+[GitHub collaborator instructions](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/repository-access-and-collaboration/inviting-collaborators-to-a-personal-repository).
 
-### Actual hosted checks
+**Public contact — pending.** A usable public email or LinkedIn URL still awaits Shiv’s choice before the contact link can be added and tested. Shiv’s actual RAG walkthrough is recorded in section 2 below.
 
-| Input/action | Expected | Observed result |
-| --- | --- | --- |
-| Import all three permitted sources | Reuse existing chunks without duplicates | Repeated on three page visits: “15 selected chunks ready; 0 newly inserted. Existing IDs are reused.” This tests repeat import; it does not prove survival of a controlled service restart. |
-| “Can I import a CSV from my laptop if PostgreSQL runs on a different machine?” | Retrieve client-side copy evidence with a source | Displayed the client-copy paragraph and the server-side COPY paragraph, with two citations. Top displayed scores were 0.384 and 0.292; they are similarity scores, not answer confidence. |
-| Open the first answer citation | Reach the manual entry that supports the quoted answer | Opened PostgreSQL 18 psql at `#APP-PSQL-META-COMMANDS-COPY`; the entry explains that psql handles the local file using local-user privileges. |
-| “What is the password for my database?” | State insufficient evidence without inventing a password | Displayed “Insufficient evidence” and no answer citation. Pass for this question. |
-| “Does jsonb automatically encrypt credit card numbers?” | Explain that the selected excerpts cannot establish this answer | **Failed.** Displayed “Extractive answer · verify the source” and a JSON storage/indexing paragraph with one citation. The paragraph did not establish the requested encryption behavior. |
-| Open source permission notice | Show the retained notices | [Hosted license notice](https://shiv-is373.xyz/api/review/license) displayed copyright, permission, and disclaimer text. The UI exposes only the three approved snapshots. |
+**Next.** Confirm the instructor’s GitHub identity and accepted access. Shiv’s RAG walkthrough is now recorded below. Real peer feedback remains pending.
 
-**Failure interpretation.** Relevant retrieval is insufficient to establish answerability. The implementation sets `supported` from ranked passages plus topic-word overlap. The topical encryption question passes that guard although the returned passage does not answer it. A required next change is an answerability check with this negative regression case, followed by a retest of both supported and unsupported questions. This failed case is retained rather than reported as successful refusal.
+## 2. RAG app + technical research
 
-### Separate evidence by environment
+**Changed.** The hosted app now uses an embedded Oxigraph 0.5.13 graph database and optional real FLAN-T5-small generation in the browser. The course brief explicitly permits a graph-only architecture. This release chooses that path. It requires no embedding model, vector index or paid inference account. The server configuration was inspected for provider variable names and model executables without displaying secret values. None was configured.
 
-| Environment | Evidence and status |
+[Hosted assistant](https://shiv-is373.xyz/rag) · [Course brief](https://github.com/kaw393939/is373-studio/blob/main/docs/projects/individual.md) · [Setup, models and evaluation](https://github.com/ssp344/my-app-studio/blob/review-3-checked/docs/review-3/graph-release.md) · [Runtime revision fe8d4e4](https://github.com/ssp344/my-app-studio/tree/fe8d4e49ede700d66f1877a7d4da41196bd051d4).
+
+**Research and representation.** Seven manually curated typed relationships cover command file readers, JSON storage formats, indexing and duplicate keys. Each relationship’s named graph identifies its supporting PostgreSQL 18 chunk. Docker builds an on-disk Oxigraph index from the versioned RDF, and the service opens that index read-only. Selected active chunk IDs filter paths before ranking. Matching graph evidence ranks first, followed by TF-IDF fallback. SQLite retains the original 15 paragraphs and provenance. The source manifest, hashes, section locators and PostgreSQL notices remain intact. Research above compares graph and vector choices. The small set of explicit relationships and the shared server’s memory cap favor the embedded graph implementation.
+
+[Graph data](https://github.com/ssp344/my-app-studio/blob/review-3-checked/corpus/relationships.nq) · [Graph traversal](https://github.com/ssp344/my-app-studio/blob/review-3-checked/app/features/review_graph.py) · [Original import research](https://github.com/ssp344/my-app-studio/blob/review-2-build/docs/review-2/source-import.md).
+
+**No-cost generation.** The reviewer chooses Generate after a supported retrieval. Transformers.js 2.17.2 and ONNX Runtime Web 1.14.0 run quantized FLAN-T5-small at model revision `311454e83bc784267fd7eef5940ee854144abbec`, with one WASM SIMD thread, greedy decoding and a 64-token output cap. First use downloads about 95 MB of public model weights. No account, key, payment method or new paid service is required. The question and retrieved context stay in the browser during inference. The visitor needs internet access for the weights and a compatible browser/device with enough memory. The app displays model-load errors and keeps the source excerpts available. Unsupported questions have no generation control.
+
+[Model/version/license](https://huggingface.co/Xenova/flan-t5-small/tree/311454e83bc784267fd7eef5940ee854144abbec) · [Generation worker](https://github.com/ssp344/my-app-studio/blob/review-3-checked/app/static/model-worker.js).
+
+**Experiment and correction.** Initial local generation using both SQL/psql paragraphs answered “psql” for SQL COPY with a filename. After changing the context to the matching citation-backed graph fact, the same model answered “PostgreSQL server.” JSON indexing produced “jsonb support indexing.” The encryption question refused before model execution. The failed initial result is retained. This bounded context comparison exposes the risk of mixing related but different command evidence. Model drafts still require source verification.
+
+[Initial local outputs](https://github.com/ssp344/my-app-studio/blob/review-3-checked/docs/review-3/local-generation-initial.json) · [Corrected local outputs](https://github.com/ssp344/my-app-studio/blob/review-3-checked/docs/review-3/local-generation.json).
+
+**Checked.**
+
+| Environment | Actual results |
 | --- | --- |
-| Local computer | Source and existing tests were inspected. A new local run was **not completed**: cloning failed because the command environment could not resolve GitHub; the default local Python lacks the app/test dependencies. Earlier [local output](https://github.com/ssp344/my-app-studio/blob/review-2-build/docs/review-2/local-checks.txt) belongs to November 19, not today. |
-| CI | Re-read the [existing successful run 44619789969](https://github.com/ssp344/my-app-studio/actions/runs/44619789969), head `c84211b849caf6061182e9ee6f330eaaed8eca70`, created November 19. No new CI run is claimed. Existing [review tests](https://github.com/ssp344/my-app-studio/blob/review-2-build/tests/test_review.py) include source rejection, query scope, repeat import, and password refusal; they do not cover the new encryption failure. |
-| Hosted app | Browser checks in the table above were performed December 1 against the live site. They are distinct from CI and local tests. |
-| Controlled restart | **Blocked, not passed.** SSH to the existing server returned “Operation not permitted” from this session. The review service was not restarted and persistence after restart was not measured. A configured volume is design evidence only. |
-| Permissions | Source permission notice was opened. Code inspection shows a three-source allowlist and selected-source query filtering. Live role/access-control and invalid-source API checks were not rerun. The public demo intentionally allows anonymous import of its approved excerpts; it offers no private uploads or per-user private corpus. |
+| Local | Formatting/Pylint passed, 107 foundation/HTTP tests, 18 cumulative contracts and three Chromium journeys passed. The real model was tested separately with downloaded weights. |
+| CI | Run 46718414208 completed successfully for runtime fe8d4e4. Both Ubuntu and Windows full-check jobs passed. Final evidence head 43cadab also passed both full-check jobs in [run 46719642905](https://github.com/ssp344/my-app-studio/actions/runs/46719642905), verified after completion. CI checks retrieval, permissions, refusal and UI behavior. Real inference results are in the local/hosted browser evidence. |
+| Hosted API | Eight supported/unsupported question cases, six invalid-source requests and three isolation cases passed. Both repeat imports inserted zero. License text matched exactly. |
+| Hosted persistence | All 15 chunk IDs and digest remained identical after restarting only review. All seven graph quads and graph digest remained identical. A graph-backed query succeeded before reimport. Reimport inserted zero. |
+| Hosted browser | Four phone routes, keyboard navigation, source-selection controls, supported citation and encryption refusal passed. |
+| Permissions | Production public selection cannot publish missing records. Initial publication is a trusted operator CLI action. Graph publication occurs at image build. A new production-boundary test verifies refusal before operator publication and zero duplicates afterward. Public query/selection requests share a 120-per-minute limit in the single-process service. Existing anonymous/member/admin contracts passed. |
+| Deployment | Only review was rebuilt/recreated. Production, QA, calculator and Traefik container IDs stayed unchanged. Existing sites returned HTTP 200. |
 
-### Restart check to finish from the existing server terminal
+[Local checks](https://github.com/ssp344/my-app-studio/blob/review-3-checked/docs/review-3/local-graph-checks.txt) · [CI run](https://github.com/ssp344/my-app-studio/actions/runs/46718414208) · [Hosted API results](https://github.com/ssp344/my-app-studio/blob/review-3-checked/docs/review-3/hosted-graph-checks.json) · [Restart data and graph evidence](https://github.com/ssp344/my-app-studio/blob/review-3-checked/docs/review-3/restart-graph-check.json) · [Deployment log](https://github.com/ssp344/my-app-studio/blob/review-3-checked/docs/review-3/graph-deployment.txt).
 
-Run only in the deployed review directory. This is a procedure, not a completed result. It restarts only the review service, without deleting its data volume.
+**Hosted generation.** The actual HTTPS page downloaded and ran the model. SQL COPY produced “PostgreSQL server” and JSON indexing produced “jsonb support indexing.” The encryption question refused with no generation control. One check attempted during restart received HTTP 502 and timed out. The ready-service rerun passed. [Actual hosted model results](https://github.com/ssp344/my-app-studio/blob/review-3-checked/docs/review-3/hosted-ready-generation.json).
 
-```sh
-cd /home/deploy/apps/is373-individual-review
-sudo docker compose -f compose.review.yaml exec -T review python -c 'import sqlite3,hashlib,json; c=sqlite3.connect("file:/data/review-corpus.sqlite3?mode=ro",uri=True); rows=c.execute("SELECT id,record FROM chunks ORDER BY id").fetchall(); print(json.dumps({"count":len(rows),"digest":hashlib.sha256(json.dumps(rows).encode()).hexdigest()}))'
-sudo docker compose -f compose.review.yaml restart review
-sudo docker compose -f compose.review.yaml ps
-sudo docker compose -f compose.review.yaml exec -T review python -c 'import sqlite3,hashlib,json; c=sqlite3.connect("file:/data/review-corpus.sqlite3?mode=ro",uri=True); rows=c.execute("SELECT id,record FROM chunks ORDER BY id").fetchall(); print(json.dumps({"count":len(rows),"digest":hashlib.sha256(json.dumps(rows).encode()).hexdigest()}))'
-sudo docker compose -f compose.review.yaml exec -T review python -c 'import urllib.request,json; data=json.dumps({"source_ids":["psql","copy","json"],"question":"Can I import a CSV from my laptop if PostgreSQL runs on a different machine?"}).encode(); req=urllib.request.Request("http://127.0.0.1:8000/api/review/query",data=data,headers={"Content-Type":"application/json"}); print(urllib.request.urlopen(req,timeout=20).read().decode())'
-```
+Final observed review-service memory was 51.75 MiB of its 192 MiB cap.
 
-Record before/after counts and digests, service status, and query result. Expect the same 15 stored records and identical digest, then a supported query **before reimporting anything**. A service startup delay or any different count/digest is a failed/incomplete check to investigate, not permission to reimport and call it persistent. Afterward, repeat the supported query on the hosted HTTPS UI and repeat import to verify zero new inserts.
+**My hosted RAG walkthrough — Shiv’s supplied observation.**
 
-**Contribution and help.** Codex inspected the existing branches, ran the December 1 browser checks, found the unsupported topical-query failure, inspected the latest existing CI result, and drafted this record and pending restart procedure. Shiv's independent observations, actual group contribution, public contact choice, and peer feedback remain pending. No new claim of independent implementation, full RAG completion, restart success, or Canvas submission is made.
+> I tested the hosted RAG app myself. It reused all 15 excerpts without adding duplicates and showed that `psql \copy` reads the CSV from my laptop.
+
+This records Shiv’s own report of the hosted import/reuse result and the client-side file-reader answer. The earlier model, CI and restart checks remain the separately linked Codex checks. Codex added the supplied wording to this existing record.
+
+**Limits and next.** Graph coverage is seven curated relationships over 15 paragraphs from three manuals. Paraphrases and unseen relationships can miss evidence. Lexical coverage is an imperfect refusal rule. Browser model accuracy and memory/performance vary by device. The brief describes approximately five short documents as a starting-scope guideline. It asks students to agree an equivalent corpus/query set with the instructor when the domain differs. It does not specify a separate approval step solely because a source set contains fewer than five documents. This app’s 15 paragraphs from three PostgreSQL manuals are disclosed, and any instructor acceptance of equivalent scope remains unevidenced. This is a scope clarification, rather than an established universal approval prerequisite. Backup recovery and broad device evaluation remain open. The earlier provider/credential blocker is resolved by browser inference. Public contact and instructor access remain unfinished.
+
+**Contribution and AI assistance.** Shiv supplied scope, the failing question, preservation requirements and the request for a no-cost implementation. Codex chose and implemented the graph path and browser inference, corrected the failed context trial, ran the checks and deployment, and drafted this record. Shiv supplied the personal hosted walkthrough quoted above. Further independent explanation and real peer feedback remain pending. Nothing has been submitted to Canvas.
