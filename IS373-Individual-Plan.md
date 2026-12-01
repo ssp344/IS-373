@@ -196,7 +196,7 @@ The deployment uses a separate Compose project and only the new paths on the exi
 | Environment | Actual results |
 | --- | --- |
 | Local | Formatting/Pylint passed, 107 foundation/HTTP tests, 18 cumulative contracts and three Chromium journeys passed. The real model was tested separately with downloaded weights. |
-| CI | Run 46718414208 completed successfully for runtime fe8d4e4. Both Ubuntu and Windows full-check jobs passed. CI checks retrieval, permissions, refusal and UI behavior. Real inference results are in the local/hosted browser evidence. |
+| CI | Run 46718414208 completed successfully for runtime fe8d4e4. Both Ubuntu and Windows full-check jobs passed. Final evidence head 43cadab also passed both full-check jobs in [run 46719642905](https://github.com/ssp344/my-app-studio/actions/runs/46719642905), verified after completion. CI checks retrieval, permissions, refusal and UI behavior. Real inference results are in the local/hosted browser evidence. |
 | Hosted API | Eight supported/unsupported question cases, six invalid-source requests and three isolation cases passed. Both repeat imports inserted zero. License text matched exactly. |
 | Hosted persistence | All 15 chunk IDs and digest remained identical after restarting only review. All seven graph quads and graph digest remained identical. A graph-backed query succeeded before reimport. Reimport inserted zero. |
 | Hosted browser | Four phone routes, keyboard navigation, source-selection controls, supported citation and encryption refusal passed. |
@@ -206,6 +206,8 @@ The deployment uses a separate Compose project and only the new paths on the exi
 [Local checks](https://github.com/ssp344/my-app-studio/blob/review-3-checked/docs/review-3/local-graph-checks.txt) · [CI run](https://github.com/ssp344/my-app-studio/actions/runs/46718414208) · [Hosted API results](https://github.com/ssp344/my-app-studio/blob/review-3-checked/docs/review-3/hosted-graph-checks.json) · [Restart data and graph evidence](https://github.com/ssp344/my-app-studio/blob/review-3-checked/docs/review-3/restart-graph-check.json) · [Deployment log](https://github.com/ssp344/my-app-studio/blob/review-3-checked/docs/review-3/graph-deployment.txt).
 
 **Hosted generation.** The actual HTTPS page downloaded and ran the model. SQL COPY produced “PostgreSQL server” and JSON indexing produced “jsonb support indexing.” The encryption question refused with no generation control. One check attempted during restart received HTTP 502 and timed out. The ready-service rerun passed. [Actual hosted model results](https://github.com/ssp344/my-app-studio/blob/review-3-checked/docs/review-3/hosted-ready-generation.json).
+
+Final observed review-service memory was 51.75 MiB of its 192 MiB cap.
 
 **Limits and next.** Graph coverage is seven curated relationships over 15 paragraphs from three manuals. Paraphrases and unseen relationships can miss evidence. Lexical coverage is an imperfect refusal rule. Browser model accuracy and memory/performance vary by device. Instructor agreement on this equivalent small corpus remains unconfirmed. Backup recovery and broad device evaluation remain open. The earlier provider/credential blocker is resolved by browser inference. Public contact and instructor access remain unfinished.
 
