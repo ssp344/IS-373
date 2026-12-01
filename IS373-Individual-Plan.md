@@ -171,9 +171,9 @@ The deployment uses a separate Compose project and only the new paths on the exi
 
 [GitHub collaborator instructions](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/repository-access-and-collaboration/inviting-collaborators-to-a-personal-repository).
 
-**Contact and student walkthrough — pending.** No usable public email/LinkedIn URL or personal walkthrough observation has been supplied. These fields await Shiv’s actual values. The existing hosted model checks above are Codex observations. A contact link can be added and tested after Shiv supplies the address or URL.
+**Public contact — pending.** A usable public email or LinkedIn URL still awaits Shiv’s choice before the contact link can be added and tested. Shiv’s actual RAG walkthrough is recorded in section 2 below.
 
-**Next.** Confirm the instructor’s GitHub identity and accepted access. Student walkthrough and real peer feedback remain pending. No student observations or peer feedback were invented.
+**Next.** Confirm the instructor’s GitHub identity and accepted access. Shiv’s RAG walkthrough is now recorded below. Real peer feedback remains pending.
 
 ## 2. RAG app + technical research
 
@@ -211,6 +211,12 @@ The deployment uses a separate Compose project and only the new paths on the exi
 
 Final observed review-service memory was 51.75 MiB of its 192 MiB cap.
 
+**My hosted RAG walkthrough — Shiv’s supplied observation.**
+
+> I tested the hosted RAG app myself. It reused all 15 excerpts without adding duplicates and showed that `psql \copy` reads the CSV from my laptop.
+
+This records Shiv’s own report of the hosted import/reuse result and the client-side file-reader answer. The earlier model, CI and restart checks remain the separately linked Codex checks. Codex added the supplied wording to this existing record.
+
 **Limits and next.** Graph coverage is seven curated relationships over 15 paragraphs from three manuals. Paraphrases and unseen relationships can miss evidence. Lexical coverage is an imperfect refusal rule. Browser model accuracy and memory/performance vary by device. The brief describes approximately five short documents as a starting-scope guideline. It asks students to agree an equivalent corpus/query set with the instructor when the domain differs. It does not specify a separate approval step solely because a source set contains fewer than five documents. This app’s 15 paragraphs from three PostgreSQL manuals are disclosed, and any instructor acceptance of equivalent scope remains unevidenced. This is a scope clarification, rather than an established universal approval prerequisite. Backup recovery and broad device evaluation remain open. The earlier provider/credential blocker is resolved by browser inference. Public contact and instructor access remain unfinished.
 
-**Contribution and AI assistance.** Shiv supplied scope, the failing question, preservation requirements and the request for a no-cost implementation. Codex chose and implemented the graph path and browser inference, corrected the failed context trial, ran the checks and deployment, and drafted this record. Independent student testing/explanation and peer feedback remain pending. Nothing has been submitted to Canvas.
+**Contribution and AI assistance.** Shiv supplied scope, the failing question, preservation requirements and the request for a no-cost implementation. Codex chose and implemented the graph path and browser inference, corrected the failed context trial, ran the checks and deployment, and drafted this record. Shiv supplied the personal hosted walkthrough quoted above. Further independent explanation and real peer feedback remain pending. Nothing has been submitted to Canvas.
