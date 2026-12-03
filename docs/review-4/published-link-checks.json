@@ -1,0 +1,228 @@
+{
+  "checked_at_utc": "2026-12-03T18:48:34.750289+00:00",
+  "record_sections": [
+    {
+      "url": "https://github.com/ssp344/IS-373/blob/review-4-improve/IS373-Individual-Plan.md#review-4-portfolio",
+      "status": 200,
+      "fragment_present": true
+    },
+    {
+      "url": "https://github.com/ssp344/IS-373/blob/review-4-improve/IS373-Individual-Plan.md#review-4-rag",
+      "status": 200,
+      "fragment_present": true
+    }
+  ],
+  "links": [
+    {
+      "url": "https://github.com/kushalpatel71/is373-group-content-system/blob/main/docs/group-plan.md#peer-review-decision-trail",
+      "status": 404,
+      "final_url": "https://github.com/kushalpatel71/is373-group-content-system/blob/main/docs/group-plan.md",
+      "authentication": "anonymous"
+    },
+    {
+      "url": "https://github.com/kushalpatel71/is373-group-content-system/commit/3b914f454b50555e8072aaca2f6d734c699244d5",
+      "status": 404,
+      "final_url": "https://github.com/kushalpatel71/is373-group-content-system/commit/3b914f454b50555e8072aaca2f6d734c699244d5",
+      "authentication": "anonymous"
+    },
+    {
+      "url": "https://github.com/kushalpatel71/is373-group-content-system/pull/2#pullrequestreview-5878564014",
+      "status": 404,
+      "final_url": "https://github.com/kushalpatel71/is373-group-content-system/pull/2",
+      "authentication": "anonymous"
+    },
+    {
+      "url": "https://github.com/kushalpatel71/is373-group-content-system/pull/3#pullrequestreview-5878989258",
+      "status": 404,
+      "final_url": "https://github.com/kushalpatel71/is373-group-content-system/pull/3",
+      "authentication": "anonymous"
+    },
+    {
+      "url": "https://github.com/ssp344/IS-373/blob/review-4-improve/docs/review-4/access-check.json",
+      "status": 200,
+      "final_url": "https://github.com/ssp344/IS-373/blob/review-4-improve/docs/review-4/access-check.json",
+      "authentication": "anonymous"
+    },
+    {
+      "url": "https://github.com/ssp344/IS-373/blob/review-4-improve/docs/review-4/local-checks.txt",
+      "status": 200,
+      "final_url": "https://github.com/ssp344/IS-373/blob/review-4-improve/docs/review-4/local-checks.txt",
+      "authentication": "anonymous"
+    },
+    {
+      "url": "https://github.com/ssp344/IS-373/blob/review-4-improve/docs/review-4/peer-notes.md",
+      "status": 200,
+      "final_url": "https://github.com/ssp344/IS-373/blob/review-4-improve/docs/review-4/peer-notes.md",
+      "authentication": "anonymous"
+    },
+    {
+      "url": "https://github.com/ssp344/IS-373/blob/review-4-improve/docs/review-4/peer-notes.md#portfolio-retry--pending",
+      "status": 200,
+      "final_url": "https://github.com/ssp344/IS-373/blob/review-4-improve/docs/review-4/peer-notes.md",
+      "authentication": "anonymous"
+    },
+    {
+      "url": "https://github.com/ssp344/IS-373/blob/review-4-improve/docs/review-4/peer-notes.md#rag-retry--pending",
+      "status": 200,
+      "final_url": "https://github.com/ssp344/IS-373/blob/review-4-improve/docs/review-4/peer-notes.md",
+      "authentication": "anonymous"
+    },
+    {
+      "url": "https://github.com/ssp344/IS-373/blob/review-4-improve/docs/review-4/public-link-checks.json",
+      "status": 200,
+      "final_url": "https://github.com/ssp344/IS-373/blob/review-4-improve/docs/review-4/public-link-checks.json",
+      "authentication": "anonymous"
+    },
+    {
+      "url": "https://github.com/ssp344/IS-373/blob/review-4-improve/docs/review-4/repeated-checks.txt",
+      "status": 200,
+      "final_url": "https://github.com/ssp344/IS-373/blob/review-4-improve/docs/review-4/repeated-checks.txt",
+      "authentication": "anonymous"
+    },
+    {
+      "url": "https://github.com/ssp344/IS-373/blob/review-4-improve/docs/review-4/repeated-evaluation.json",
+      "status": 200,
+      "final_url": "https://github.com/ssp344/IS-373/blob/review-4-improve/docs/review-4/repeated-evaluation.json",
+      "authentication": "anonymous"
+    },
+    {
+      "url": "https://github.com/ssp344/my-app-studio/blob/87174fb/app/features/review_graph.py",
+      "status": 200,
+      "final_url": "https://github.com/ssp344/my-app-studio/blob/87174fb/app/features/review_graph.py",
+      "authentication": "anonymous"
+    },
+    {
+      "url": "https://github.com/ssp344/my-app-studio/blob/87174fb/app/static/rag.js",
+      "status": 200,
+      "final_url": "https://github.com/ssp344/my-app-studio/blob/87174fb/app/static/rag.js",
+      "authentication": "anonymous"
+    },
+    {
+      "url": "https://github.com/ssp344/my-app-studio/blob/87174fb/app/static/review.css",
+      "status": 200,
+      "final_url": "https://github.com/ssp344/my-app-studio/blob/87174fb/app/static/review.css",
+      "authentication": "anonymous"
+    },
+    {
+      "url": "https://github.com/ssp344/my-app-studio/blob/87174fb/app/templates/portfolio.html",
+      "status": 200,
+      "final_url": "https://github.com/ssp344/my-app-studio/blob/87174fb/app/templates/portfolio.html",
+      "authentication": "anonymous"
+    },
+    {
+      "url": "https://github.com/ssp344/my-app-studio/blob/87174fb/app/templates/rag.html",
+      "status": 200,
+      "final_url": "https://github.com/ssp344/my-app-studio/blob/87174fb/app/templates/rag.html",
+      "authentication": "anonymous"
+    },
+    {
+      "url": "https://github.com/ssp344/my-app-studio/blob/87174fb/corpus/LICENSE-PostgreSQL.txt",
+      "status": 200,
+      "final_url": "https://github.com/ssp344/my-app-studio/blob/87174fb/corpus/LICENSE-PostgreSQL.txt",
+      "authentication": "anonymous"
+    },
+    {
+      "url": "https://github.com/ssp344/my-app-studio/blob/87174fb/corpus/chunks.json",
+      "status": 200,
+      "final_url": "https://github.com/ssp344/my-app-studio/blob/87174fb/corpus/chunks.json",
+      "authentication": "anonymous"
+    },
+    {
+      "url": "https://github.com/ssp344/my-app-studio/blob/87174fb/corpus/relationships.nq",
+      "status": 200,
+      "final_url": "https://github.com/ssp344/my-app-studio/blob/87174fb/corpus/relationships.nq",
+      "authentication": "anonymous"
+    },
+    {
+      "url": "https://github.com/ssp344/my-app-studio/blob/87174fb/corpus/sources.json",
+      "status": 200,
+      "final_url": "https://github.com/ssp344/my-app-studio/blob/87174fb/corpus/sources.json",
+      "authentication": "anonymous"
+    },
+    {
+      "url": "https://github.com/ssp344/my-app-studio/blob/87174fb/docs/review-3/graph-release.md",
+      "status": 200,
+      "final_url": "https://github.com/ssp344/my-app-studio/blob/87174fb/docs/review-3/graph-release.md",
+      "authentication": "anonymous"
+    },
+    {
+      "url": "https://github.com/ssp344/my-app-studio/blob/87174fb/scripts/evaluate_review4.py",
+      "status": 200,
+      "final_url": "https://github.com/ssp344/my-app-studio/blob/87174fb/scripts/evaluate_review4.py",
+      "authentication": "anonymous"
+    },
+    {
+      "url": "https://github.com/ssp344/my-app-studio/blob/87174fb/tests/browser/test_browser.py",
+      "status": 200,
+      "final_url": "https://github.com/ssp344/my-app-studio/blob/87174fb/tests/browser/test_browser.py",
+      "authentication": "anonymous"
+    },
+    {
+      "url": "https://github.com/ssp344/my-app-studio/compare/review-3-checked...review-4-improve",
+      "status": 200,
+      "final_url": "https://github.com/ssp344/my-app-studio/compare/review-3-checked...review-4-improve",
+      "authentication": "anonymous"
+    },
+    {
+      "url": "https://github.com/ssp344/my-app-studio/tree/review-4-improve",
+      "status": 200,
+      "final_url": "https://github.com/ssp344/my-app-studio/tree/review-4-improve",
+      "authentication": "anonymous"
+    },
+    {
+      "url": "https://job-boards.greenhouse.io/togetherai/jobs/5186628007",
+      "status": 200,
+      "final_url": "https://job-boards.greenhouse.io/togetherai?error=true",
+      "authentication": "anonymous"
+    },
+    {
+      "url": "https://shiv-is373.xyz/portfolio",
+      "status": 200,
+      "final_url": "https://shiv-is373.xyz/portfolio",
+      "authentication": "anonymous"
+    },
+    {
+      "url": "https://shiv-is373.xyz/portfolio/delivery",
+      "status": 200,
+      "final_url": "https://shiv-is373.xyz/portfolio/delivery",
+      "authentication": "anonymous"
+    },
+    {
+      "url": "https://shiv-is373.xyz/portfolio/rag",
+      "status": 200,
+      "final_url": "https://shiv-is373.xyz/portfolio/rag",
+      "authentication": "anonymous"
+    },
+    {
+      "url": "https://shiv-is373.xyz/rag",
+      "status": 200,
+      "final_url": "https://shiv-is373.xyz/rag",
+      "authentication": "anonymous"
+    },
+    {
+      "url": "https://www.postgresql.org/docs/18/app-psql.html",
+      "status": 200,
+      "final_url": "https://www.postgresql.org/docs/18/app-psql.html",
+      "authentication": "anonymous"
+    },
+    {
+      "url": "https://www.postgresql.org/docs/18/datatype-json.html",
+      "status": 200,
+      "final_url": "https://www.postgresql.org/docs/18/datatype-json.html",
+      "authentication": "anonymous"
+    },
+    {
+      "url": "https://www.postgresql.org/docs/18/datatype-json.html#DATATYPE-JSON",
+      "status": 200,
+      "final_url": "https://www.postgresql.org/docs/18/datatype-json.html",
+      "authentication": "anonymous"
+    },
+    {
+      "url": "https://www.postgresql.org/docs/18/sql-copy.html",
+      "status": 200,
+      "final_url": "https://www.postgresql.org/docs/18/sql-copy.html",
+      "authentication": "anonymous"
+    }
+  ],
+  "limits": "HTTP status does not establish access to private evidence. Private team links require professor access. Historical employer posting redirects to error page."
+}

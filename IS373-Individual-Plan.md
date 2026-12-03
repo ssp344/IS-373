@@ -224,7 +224,7 @@ This records Shiv’s own report of the hosted import/reuse result and the clien
 
 # Review 4 Improve
 
-I am Shiv Patel (GitHub: ssp344). My classmate reviewer was Kushal Patel. This update preserves the earlier reviews. The fixes are published as source on separate `review-4-improve` branches; they have not been deployed. Peer retries remain pending. Automated results below belong to Codex, not Kushal.
+I am Shiv Patel (GitHub: ssp344). My classmate reviewer was Kushal Patel. This update preserves the earlier reviews. The fixes are published as source on separate `review-4-improve` branches; they have not been deployed. Peer retries remain pending. Automated results below belong to Codex, not Kushal. [Published section and evidence link verification](docs/review-4/published-link-checks.json) confirms both section anchors and records the private-link and historical-job exceptions.
 
 <a name="review-4-portfolio"></a>
 
