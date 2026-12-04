@@ -224,6 +224,8 @@ This records Shiv’s own report of the hosted import/reuse result and the clien
 
 # Review 4 Improve
 
+**Final hosted articles (December 4):** [1. Individual Portfolio + Career Research](https://shiv-is373.xyz/portfolio/career) · [2. Individual RAG App + Technical Research](https://shiv-is373.xyz/portfolio/rag). Stable Canvas Website URL: [Final Products portfolio](https://shiv-is373.xyz/portfolio). The dated local-only account below describes the earlier Review 4 state; see [Final Products](#final-products) for the release.
+
 I am Shiv Patel (GitHub: ssp344). My classmate reviewer was Kushal Patel. This update preserves the earlier reviews. The fixes are published as source on separate `review-4-improve` branches; they have not been deployed. Peer retries remain pending. Automated results below belong to Codex, not Kushal. [Published section and evidence link verification](docs/review-4/published-link-checks.json) confirms both section anchors and records the private-link and historical-job exceptions.
 
 <a name="review-4-portfolio"></a>
@@ -272,3 +274,37 @@ The HTML checks confirmed the instruction beside the initially disabled button a
 **Preview and repeat.** From the `review-4-local` app clone, run `python3 studio.py run --plain --port 8014`, then open `http://127.0.0.1:8014/portfolio` and `http://127.0.0.1:8014/rag`. These loopback URLs work only on the computer running the app. A fresh clone needs `python3 studio.py setup` first. Run `.venv/bin/python -m scripts.evaluate_review4` to reproduce the automated evaluation. No public preview of the Review 4 fixes exists yet.
 
 **Contribution and help.** I supplied my own failing interaction and requested the instruction. Codex implemented it, ran and recorded the separate automated checks, and drafted the record. Kushal's results remain unfilled. No new Review 4 issue, peer result, deployment or Canvas submission is claimed.
+
+
+# Final Products
+
+**Shiv Patel (ssp344) · December 4, 2026.**
+
+**Canvas Website URL:** https://shiv-is373.xyz/portfolio — stable landing page; update the articles at these same routes through the Improve deadline. Canvas submission is left to Shiv.
+
+- [1. Individual Portfolio + Career Research — hosted article](https://shiv-is373.xyz/portfolio/career)
+- [2. Individual RAG App + Technical Research — hosted article](https://shiv-is373.xyz/portfolio/rag)
+- [Working PostgreSQL assistant](https://shiv-is373.xyz/rag) · [Individual source](https://github.com/ssp344/my-app-studio/tree/review-4-improve) · [Final check and release evidence](https://github.com/ssp344/my-app-studio/tree/review-4-improve/docs/final-products)
+- [Group case study](https://shiv-is373.xyz/portfolio/delivery) · [Published Physics guide #8](https://physics.192.81.212.73.sslip.io/guides/8) · [Open public audit](https://physics.192.81.212.73.sslip.io/api/briefs/8)
+
+## 1. Individual portfolio + career research
+
+**Built and why.** Continue the existing green FastAPI portfolio and Review 4 explicit links, with both hosted articles visible near the top and numbered review sections. My verified Review 1 target is Junior AI Platform Engineer and reader is an early-career platform hiring manager. The dated Together AI infrastructure posting's requirement for automated tests/CI/CD informed putting release evidence beside the case. The original employer URL now redirects to a jobs error; the article labels it historical and links the dated research, without claiming an active job or verified eligibility.
+
+**Changed.** Corrected the stale “planning only” Physics description using group main `7b5a1b4`. My backend work is in [PR #7](https://github.com/kushalpatel71/is373-group-content-system/pull/7) and [PR #8](https://github.com/kushalpatel71/is373-group-content-system/pull/8): administrative intake/validation, citation checks, CSRF handling and regression tests. The article links the detailed backend report and retests. It credits Kushal with frontend/integration/deployment and Amman with database/revision/retrieval. It distinguishes my closed unmerged verification PR #10 from its patches preserved in merged PR #12. Public guide #8 audit records ssp344 approval/publication and Kushal authorship. Group checks are dated existing results, not newly rerun or attributed to me as personal execution.
+
+**Checked.** Formatting/lint, 107 application tests and 18 contracts passed. The current route test includes `/portfolio/career`. Local full-check browser startup failed from macOS MachPort permissions and is recorded; Ubuntu/Windows CI and hosted browser observations are recorded separately in final evidence. No failed/omitted browser test is presented as passed.
+
+**Peer review and gap.** Kushal's reported navigation confusion led to project-named links, retained from Review 4. No actual Individual Review 4 peer-review GitHub issue was found; historical lesson issues are not substitutes. His role/skill/evidence retry is pending. Actual group issue #11 and backend review records are linked as related group evidence. Private group links cannot be inspected anonymously; public guide/audit are linked and professor GitHub access remains unverified.
+
+## 2. Individual RAG app + technical research
+
+**Built and why.** Retained Oxigraph graph retrieval with seven curated, evidence-backed relationships and TF-IDF fallback, SQLite paragraph/provenance storage and browser FLAN-T5-small generation. PostgreSQL is the source topic, not the individual app's database. The article explains the tradeoff against the original vector approach: direct inspectable relationships and a small hosting footprint versus curation and limited paraphrase coverage. No vector benchmark or learned embeddings are claimed.
+
+**Trace.** Permitted PostgreSQL 18 JSON snapshot → manifest and paragraph hash/locator → `pg18-json-f9c8cfba826f39e5` in SQLite and jsonb/supports/indexing in the evidence graph → selected-source retrieval → model input from the cited fact → model draft → [openable JSON Types citation](https://www.postgresql.org/docs/18/datatype-json.html#DATATYPE-JSON). Public import selects trusted published snapshots; repeats reuse IDs. The browser model is separate from the API's extractive answer.
+
+**Changed and checked.** Preserved Review 4's import-first instruction and accessibility association. The fresh local evaluation runs both exact questions in an isolated temporary database; hosted checks record the release results. “Does jsonb support indexing?” returns a supported excerpt and JSON Types citation. “Does jsonb automatically encrypt credit card numbers?” returns insufficient evidence, no answer citations and no generation control. Topical JSON storage passages do not provide automatic-encryption, card-protection or key-management evidence. The app should disclose insufficient evidence from this selected corpus and request an appropriate source, without inferring an answer from a topic match. Current exact model output is recorded in final browser evidence.
+
+**Limits and assistance.** Seven relationships over 15 paragraphs from three manuals, lexical coverage failures, model mistakes/device limits and unevidenced equivalent-corpus acceptance remain disclosed. Kushal's RAG before/retry and an Individual Review 4 peer issue remain missing. Codex implemented the individual app/final pages, inspected actual GitHub/group evidence and ran the checks; Shiv supplied scope, observations and existing contributions. No new student explanation or peer result was invented.
+
+**Release.** Before this task the live service marker and source hashes identified Review 3 runtime `fe8d4e4`, not Review 4. Final runtime is `c356f14f6ad5b6d1e28af1e8166772b7a48c43bc`, deployed through the existing scoped Compose source-bundle workflow. Only `review` was recreated; other container IDs stayed unchanged. A check immediately during startup received HTTP 502; ready-service results are recorded separately. Runtime source matching and anonymous route/link results are in the final evidence directory. Earlier no-deployment statements describe the previous task. No Canvas submission was performed.
